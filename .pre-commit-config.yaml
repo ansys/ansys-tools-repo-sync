@@ -9,7 +9,7 @@ repos:
     args: ["--ignore-words", "doc/styles/config/vocabularies/ANSYS/accept.txt", "-w"]
 
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: 9026c9127e153371d7a78dfcb0c45ae2046a3d10  # frozen: v0.17.6
+  rev: 38633d9dcfcefeec97cfd6ca7d3466f08dd696d4  # frozen: v0.17.7
   hooks:
     - id: ruff-check
     - id: ruff-format
@@ -28,7 +28,7 @@ repos:
     - id: zizmor
 
 - repo: https://github.com/tox-dev/pyproject-fmt
-  rev: 6047d757bd7d8cf96bb6abdad75b15edd93f489b  # frozen: v2.31.4
+  rev: 33b740b07329c1bfffaa2831e225b894eb61dccd  # frozen: v2.31.6
   hooks:
     - id: pyproject-fmt
       args: [--keep-full-version]
